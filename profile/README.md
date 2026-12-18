@@ -8,5 +8,5 @@
 <p align="center">Independent searcher. No sandwiching.</p>
 
 <p align="center">
-  <a href="https://x.com/arbitlabs">X</a> · <a href="mailto:team@arbitlabs.io">team@arbitlabs.io</a>
+  <a href="https://x.com/arbitlabs">X</a> · <a href="mailto:team@arbit.xyz">team@arbit.xyz</a>
 </p>
